@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== FIXED NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">APEX<span>.</span></a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-item active">Home</a></li>
+        <li><a href="#about"    class="nav-item">About</a></li>
+        <li><a href="#services" class="nav-item">Services</a></li>
+        <li><a href="#work"     class="nav-item">Work</a></li>
+        <li><a href="#contact"  class="nav-item">Contact</a></li>
+        <li><a href="#contact"  class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="section hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to the Future</p>
+      <h1 class="hero-title">WE BUILD<br><span>DIGITAL</span><br>EXPERIENCES</h1>
+      <p class="hero-sub">Crafting bold interfaces that captivate, convert, and leave an impression long after the click.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary">See Our Work</a>
+        <a href="#about" class="btn-ghost">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-label">About Us</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">We're a creative studio obsessed with craft</h2>
+          <p>Founded on the belief that design is never decoration — it's strategy made visible. Our team of designers, engineers, and storytellers build products that feel inevitable.</p>
+          <p>Every pixel deliberate. Every interaction earned. Every project a signature.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">12+</span><span class="stat-label">Years of Experience</span></div>
+          <div class="stat"><span class="stat-num">340</span><span class="stat-label">Projects Delivered</span></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Client Satisfaction</span></div>
+          <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Team Members</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title center">Services built for <em>impact</em></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">&#9670;</div>
+          <h3>UI/UX Design</h3>
+          <p>Interfaces that are intuitive by design and delightful in execution. We map every journey with precision.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#9671;</div>
+          <h3>Web Development</h3>
+          <p>Fast, scalable, accessible — we engineer the web the way it should be, from foundations to finishing touches.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#9670;</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, systems, and voice. We build brands that hold their shape across every surface and every screen.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#9671;</div>
+          <h3>Motion & 3D</h3>
+          <p>Animation that earns its keep. Motion used as a language — not decoration — to guide, delight, and inform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK SECTION ===== -->
+  <section id="work" class="section work">
+    <div class="container">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">Selected Work</h2>
+      <div class="work-grid">
+        <div class="work-card" style="--accent:#e63946;">
+          <div class="work-img" style="background:#1a1a2e;"></div>
+          <div class="work-info">
+            <span class="work-tag">Branding</span>
+            <h3>Nova Finance</h3>
+          </div>
+        </div>
+        <div class="work-card" style="--accent:#06d6a0;">
+          <div class="work-img" style="background:#0d1b2a;"></div>
+          <div class="work-info">
+            <span class="work-tag">Web App</span>
+            <h3>Pulse Dashboard</h3>
+          </div>
+        </div>
+        <div class="work-card" style="--accent:#ffd166;">
+          <div class="work-img" style="background:#2d1b33;"></div>
+          <div class="work-info">
+            <span class="work-tag">Motion</span>
+            <h3>Orbit Campaign</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact">
+    <div class="container contact-inner">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's make something <em>great</em></h2>
+      <p class="contact-sub">Drop us a line and we'll be in touch within 24 hours.</p>
+      <div class="contact-form">
+        <input type="text"  placeholder="Your Name"  class="form-input" />
+        <input type="email" placeholder="Your Email" class="form-input" />
+        <textarea placeholder="Tell us about your project..." class="form-input form-textarea"></textarea>
+        <button class="btn-primary full-width">Send Message &#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">APEX<span>.</span></span>
+      <p>&copy; 2026 APEX Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
